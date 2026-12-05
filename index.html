@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FLYERS : quiz amusants et tests de personnalité à partager avec tes amis.">
+  <title>FLYERS — Découvre ton profil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="FLYERS accueil">FLYERS<span>.</span></a>
+    <span class="tag">QUIZ • PERSONNALITÉ • FUN</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TON MOMENT, TON RÉSULTAT</p>
+        <h1>Tu te connais<br><span>vraiment ?</span></h1>
+        <p class="intro">Réponds à quelques questions, découvre ton profil et partage ton résultat avec tes amis.</p>
+        <a class="primary-btn" href="#quizzes">Découvrir les quiz <span>→</span></a>
+        <p class="small-note">Gratuit · Sans inscription · En quelques minutes</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="floating-card card-a">✨ Curiosité</div>
+        <div class="floating-card card-b">💡 Créativité</div>
+        <div class="main-card"><div class="spark">✦</div><div class="card-face">?</div><strong>Quel est ton<br>vrai profil ?</strong><small>Le découvre en 2 min</small></div>
+      </div>
+    </section>
+
+    <section class="quiz-section" id="quizzes">
+      <div class="section-heading">
+        <div><p class="eyebrow">CHOISIS TON EXPÉRIENCE</p><h2>À toi de jouer.</h2></div>
+        <span class="count">01 — 03</span>
+      </div>
+      <div class="quiz-grid">
+        <article class="quiz-card featured">
+          <div class="quiz-icon purple">✦</div><p class="category">PERSONNALITÉ</p>
+          <h3>Quel est ton super-pouvoir ?</h3>
+          <p>Découvre la qualité qui te distingue dans un groupe.</p>
+          <button class="text-btn" data-quiz="power">Faire le quiz <span>→</span></button>
+        </article>
+        <article class="quiz-card">
+          <div class="quiz-icon orange">☀</div><p class="category">AMITIÉ</p>
+          <h3>Quel ami es-tu ?</h3>
+          <p>Le moteur, le confident ou celui qui fait rire tout le monde ?</p>
+          <button class="text-btn" data-quiz="friend">Faire le quiz <span>→</span></button>
+        </article>
+        <article class="quiz-card">
+          <div class="quiz-icon green">⌁</div><p class="category">IMAGINATION</p>
+          <h3>Quel monde te ressemble ?</h3>
+          <p>Explore l'univers imaginaire qui correspond à tes choix.</p>
+          <button class="text-btn" data-quiz="world">Faire le quiz <span>→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="quiz-panel hidden" id="quiz-panel" aria-live="polite">
+      <div class="quiz-progress"><span id="progress-label">QUESTION 1 / 5</span><div><i id="progress-bar"></i></div></div>
+      <p class="eyebrow" id="quiz-category">TON QUIZ</p>
+      <h2 id="question-title">Question</h2>
+      <div id="answers" class="answers"></div>
+      <p class="quiz-hint">Choisis la réponse qui te ressemble le plus.</p>
+    </section>
+
+    <section class="result-panel hidden" id="result-panel" aria-live="polite">
+      <p class="eyebrow">TON RÉSULTAT EST PRÊT</p>
+      <div class="result-symbol">✦</div>
+      <h2 id="result-title">Ton profil</h2>
+      <p id="result-description"></p>
+      <div class="result-actions">
+        <button class="primary-btn" id="share-btn">Partager mon résultat ↗</button>
+        <button class="secondary-btn" id="retry-btn">Refaire un quiz</button>
+      </div>
+    </section>
+
+    <section class="bottom-cta">
+      <span>✦</span><div><h2>Un quiz, une découverte.</h2><p>Reviens bientôt pour de nouveaux défis.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#">FLYERS<span>.</span></a><p>Du fun, de la curiosité et de bonnes surprises.</p><small>© <span id="year"></span> FLYERS · Divertissement uniquement</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
